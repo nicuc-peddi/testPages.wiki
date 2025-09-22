@@ -3,7 +3,7 @@ The UIGenerator uses custom metadata attributes for properties and classes in or
 
 _In the upcoming future, support for methods attributes will be added as well._
 
-This documentation refers to all the custom metadata created and should offer proper examples on how to use them. There are 2 (3) main chapters splitting the attributes regarding their respective use namely **classes**, **properties**. (methods.)
+This documentation refers to all the custom metadata created and should offer proper examples on how to use them. There are 3 main chapters splitting the attributes regarding their respective use namely **classes**, **properties**, **methods**.
 
 # Class Attributes
 
@@ -188,3 +188,6 @@ It has no dependencies and no parameters.
   <img width="370" height="127" alt="image" src="https://github.com/user-attachments/assets/b05fdc47-c29a-490b-b90c-0ddb6bb78376" />
 </div>
 
+# Methods Attributes
+
+_Coming soon..._
