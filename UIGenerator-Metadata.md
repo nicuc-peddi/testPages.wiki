@@ -1,0 +1,1 @@
+The UIGenerator uses custom metadata attributes for properties and classes in order to generate controls for the related objects.
