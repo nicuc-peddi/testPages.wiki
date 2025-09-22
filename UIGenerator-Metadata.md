@@ -8,9 +8,9 @@ This documentation refers to all the custom metadata created and should offer pr
 # Class Attributes
 
 ## Include System
-Used for automatically generating more complex menus with the UIGenerator. This attribute works together with an interface (`IObjectSystem`) and a UserControl (`SystemsPanel`) to generate the UI at runtime. 
+Used for automatically generating more complex menus with the UIGenerator. This attribute works together with an interface (`IObjectSystem`) and a UserControl (`SystemsPanel`) to generate the UI at runtime. `IObjectSystem` contains a property called "`Name`" which needs to be set in inheriting classes for the title of the card.
 
-**_Dependencies_**
+<u>**_Dependencies_**</u>
 
 It is depending on **1 enumeration** and also offers the possibility of ordering the specific sub menus through a byte field. The enumeration is called `SystemClasses` and represents the main menus in which the the runtime UI should be generated. _**It cannot be inherited**_.
 
@@ -25,7 +25,7 @@ It is depending on **1 enumeration** and also offers the possibility of ordering
  };`
 
 
-**_Header Usage_**
+<u>**_Header Usage_**</u>
 
 Since the attribute has 2 constructors it also has 2 working header formats.
 
